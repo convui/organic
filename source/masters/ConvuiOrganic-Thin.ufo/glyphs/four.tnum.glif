@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four.tnum" format="2">
+  <advance width="633"/>
+  <outline>
+    <contour>
+      <point x="448" y="699" type="qcurve"/>
+      <point x="457" y="701"/>
+      <point x="465" y="694" type="qcurve"/>
+      <point x="473" y="687"/>
+      <point x="473" y="676" type="qcurve"/>
+      <point x="473" y="233" type="line"/>
+      <point x="547" y="233" type="line"/>
+      <point x="556" y="233"/>
+      <point x="569" y="219"/>
+      <point x="569" y="209" type="qcurve"/>
+      <point x="569" y="200"/>
+      <point x="556" y="185"/>
+      <point x="547" y="185" type="qcurve"/>
+      <point x="473" y="185" type="line"/>
+      <point x="473" y="24" type="line"/>
+      <point x="473" y="14"/>
+      <point x="460" y="0"/>
+      <point x="451" y="0" type="qcurve"/>
+      <point x="442" y="0"/>
+      <point x="429" y="14"/>
+      <point x="429" y="24" type="qcurve"/>
+      <point x="429" y="185" type="line"/>
+      <point x="80" y="185" type="line"/>
+      <point x="66" y="185"/>
+      <point x="60" y="199" type="qcurve"/>
+      <point x="54" y="214"/>
+      <point x="63" y="225" type="qcurve"/>
+      <point x="433" y="691" type="line"/>
+      <point x="439" y="698"/>
+    </contour>
+    <contour>
+      <point x="429" y="611" type="line"/>
+      <point x="128" y="233" type="line"/>
+      <point x="429" y="233" type="line"/>
+    </contour>
+  </outline>
+</glyph>

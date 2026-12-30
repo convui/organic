@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yacute" format="2">
+  <advance width="729"/>
+  <unicode hex="00DD"/>
+  <outline>
+    <contour>
+      <point x="632" y="700" type="qcurve"/>
+      <point x="652" y="699"/>
+      <point x="667" y="686" type="qcurve"/>
+      <point x="688" y="671"/>
+      <point x="693" y="621"/>
+      <point x="676" y="602" type="qcurve"/>
+      <point x="426" y="305" type="line"/>
+      <point x="426" y="60" type="line"/>
+      <point x="426" y="35"/>
+      <point x="390" y="0"/>
+      <point x="364" y="0" type="qcurve"/>
+      <point x="339" y="0"/>
+      <point x="302" y="35"/>
+      <point x="302" y="60" type="qcurve"/>
+      <point x="302" y="305" type="line"/>
+      <point x="53" y="602" type="line"/>
+      <point x="36" y="621"/>
+      <point x="41" y="671"/>
+      <point x="61" y="686" type="qcurve"/>
+      <point x="81" y="702"/>
+      <point x="106" y="700" type="qcurve"/>
+      <point x="132" y="698"/>
+      <point x="148" y="678" type="qcurve"/>
+      <point x="364" y="422" type="line"/>
+      <point x="581" y="678" type="line"/>
+      <point x="600" y="701"/>
+    </contour>
+    <contour>
+      <point x="424" y="936" type="qcurve"/>
+      <point x="428" y="936"/>
+      <point x="433" y="936" type="qcurve"/>
+      <point x="451" y="933"/>
+      <point x="463" y="920" type="qcurve"/>
+      <point x="475" y="906"/>
+      <point x="471" y="870"/>
+      <point x="457" y="859" type="qcurve"/>
+      <point x="329" y="757" type="line"/>
+      <point x="315" y="746"/>
+      <point x="278" y="749"/>
+      <point x="266" y="763" type="qcurve"/>
+      <point x="254" y="777"/>
+      <point x="258" y="812"/>
+      <point x="272" y="824" type="qcurve"/>
+      <point x="400" y="925" type="line"/>
+      <point x="411" y="935"/>
+    </contour>
+  </outline>
+</glyph>

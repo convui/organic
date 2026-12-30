@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macron" format="2">
+  <advance width="434"/>
+  <unicode hex="00AF"/>
+  <outline>
+    <contour>
+      <point x="94.0" y="660.0" type="line" smooth="yes"/>
+      <point x="73.56546425626065" y="660.0"/>
+      <point x="57.0" y="643.4345357437394"/>
+      <point x="57.0" y="623.0" type="curve" smooth="yes"/>
+      <point x="57.0" y="602.5654642562606"/>
+      <point x="73.56546425626065" y="586.0"/>
+      <point x="94.0" y="586.0" type="curve" smooth="yes"/>
+      <point x="340.0" y="586.0" type="line" smooth="yes"/>
+      <point x="360.4345357437394" y="586.0"/>
+      <point x="377.00000000000006" y="602.5654642562606"/>
+      <point x="377.00000000000006" y="623.0" type="curve" smooth="yes"/>
+      <point x="377.00000000000006" y="643.4345357437394"/>
+      <point x="360.4345357437394" y="660.0"/>
+      <point x="340.00000000000006" y="660.0" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

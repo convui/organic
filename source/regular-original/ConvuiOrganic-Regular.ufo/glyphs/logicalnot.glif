@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicalnot" format="2">
+  <advance width="598"/>
+  <unicode hex="00AC"/>
+  <outline>
+    <contour>
+      <point x="99.5" y="392.5" type="line" smooth="yes"/>
+      <point x="76.0278981321913" y="392.5"/>
+      <point x="57.0" y="373.4721018678087"/>
+      <point x="57.0" y="350.0" type="curve" smooth="yes"/>
+      <point x="57.0" y="326.5278981321913"/>
+      <point x="76.0278981321913" y="307.5"/>
+      <point x="99.5" y="307.5" type="curve" smooth="yes"/>
+      <point x="456.0" y="307.5" type="line"/>
+      <point x="456.0" y="206.0" type="line" smooth="yes"/>
+      <point x="456.0" y="182.52789813219124"/>
+      <point x="475.0278981321913" y="163.5"/>
+      <point x="498.5" y="163.5" type="curve" smooth="yes"/>
+      <point x="521.9721018678088" y="163.5"/>
+      <point x="541.0" y="182.52789813219124"/>
+      <point x="541.0" y="206.0" type="curve" smooth="yes"/>
+      <point x="541.0" y="350.0" type="line" smooth="yes"/>
+      <point x="540.9976532390227" y="373.47112973885953"/>
+      <point x="521.9711297388594" y="392.49765323902267"/>
+      <point x="498.49999999999994" y="392.5" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

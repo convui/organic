@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brokenbar" format="2">
+  <advance width="170"/>
+  <unicode hex="00A6"/>
+  <outline>
+    <contour>
+      <point x="85" y="750" type="qcurve"/>
+      <point x="96" y="750"/>
+      <point x="111" y="734"/>
+      <point x="111" y="722" type="qcurve"/>
+      <point x="111" y="429" type="line"/>
+      <point x="111" y="417"/>
+      <point x="96" y="401"/>
+      <point x="85" y="401" type="qcurve"/>
+      <point x="74" y="401"/>
+      <point x="59" y="417"/>
+      <point x="59" y="429" type="qcurve"/>
+      <point x="59" y="722" type="line"/>
+      <point x="59" y="734"/>
+      <point x="74" y="750"/>
+    </contour>
+    <contour>
+      <point x="85" y="300" type="qcurve"/>
+      <point x="96" y="300"/>
+      <point x="111" y="284"/>
+      <point x="111" y="272" type="qcurve"/>
+      <point x="111" y="-22" type="line"/>
+      <point x="111" y="-34"/>
+      <point x="96" y="-50"/>
+      <point x="85" y="-50" type="qcurve"/>
+      <point x="74" y="-50"/>
+      <point x="59" y="-34"/>
+      <point x="59" y="-22" type="qcurve"/>
+      <point x="59" y="272" type="line"/>
+      <point x="59" y="284"/>
+      <point x="74" y="300"/>
+    </contour>
+  </outline>
+</glyph>

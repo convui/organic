@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ordfeminine" format="2">
+  <advance width="370"/>
+  <unicode hex="00AA"/>
+  <outline>
+    <contour>
+      <point x="185" y="705" type="qcurve"/>
+      <point x="211" y="705"/>
+      <point x="257" y="688"/>
+      <point x="286" y="669" type="qcurve"/>
+      <point x="289" y="682" type="line"/>
+      <point x="289" y="691"/>
+      <point x="301" y="704"/>
+      <point x="310" y="704" type="qcurve"/>
+      <point x="319" y="704"/>
+      <point x="332" y="691"/>
+      <point x="332" y="682" type="qcurve"/>
+      <point x="332" y="549" type="line"/>
+      <point x="332" y="419" type="line"/>
+      <point x="332" y="410"/>
+      <point x="319" y="397"/>
+      <point x="310" y="397" type="qcurve"/>
+      <point x="301" y="397"/>
+      <point x="289" y="409"/>
+      <point x="289" y="419" type="qcurve"/>
+      <point x="286" y="431" type="line"/>
+      <point x="257" y="411"/>
+      <point x="211" y="393"/>
+      <point x="185" y="393" type="qcurve"/>
+      <point x="144" y="393"/>
+      <point x="78" y="436"/>
+      <point x="38" y="506"/>
+      <point x="38" y="549" type="qcurve"/>
+      <point x="38" y="593"/>
+      <point x="78" y="664"/>
+      <point x="144" y="705"/>
+    </contour>
+    <contour>
+      <point x="185" y="660" type="qcurve"/>
+      <point x="141" y="660"/>
+      <point x="81" y="598"/>
+      <point x="81" y="549" type="qcurve"/>
+      <point x="81" y="501"/>
+      <point x="141" y="440"/>
+      <point x="185" y="440" type="qcurve"/>
+      <point x="229" y="440"/>
+      <point x="289" y="501"/>
+      <point x="289" y="549" type="qcurve"/>
+      <point x="289" y="598"/>
+      <point x="229" y="660"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,95 @@
+{
+  "axis": {
+    "tag": "wght",
+    "min": 100,
+    "default": 400,
+    "max": 800
+  },
+  "glyphs": 373,
+  "characters": 351,
+  "styles": {
+    "Thin": {
+      "weight": 100,
+      "ttf_otf_cmap_identical": true,
+      "portuguese_NFC_NFD": true,
+      "kern_dlig_tnum": true,
+      "six_sizes_rendered": true,
+      "variable_advance_match": true,
+      "editable_ufo_readable": true
+    },
+    "ExtraLight": {
+      "weight": 200,
+      "ttf_otf_cmap_identical": true,
+      "portuguese_NFC_NFD": true,
+      "kern_dlig_tnum": true,
+      "six_sizes_rendered": true,
+      "variable_advance_match": true,
+      "editable_ufo_readable": true
+    },
+    "Light": {
+      "weight": 300,
+      "ttf_otf_cmap_identical": true,
+      "portuguese_NFC_NFD": true,
+      "kern_dlig_tnum": true,
+      "six_sizes_rendered": true,
+      "variable_advance_match": true,
+      "editable_ufo_readable": true
+    },
+    "Regular": {
+      "weight": 400,
+      "ttf_otf_cmap_identical": true,
+      "portuguese_NFC_NFD": true,
+      "kern_dlig_tnum": true,
+      "six_sizes_rendered": true,
+      "variable_advance_match": true,
+      "editable_ufo_readable": true
+    },
+    "Medium": {
+      "weight": 500,
+      "ttf_otf_cmap_identical": true,
+      "portuguese_NFC_NFD": true,
+      "kern_dlig_tnum": true,
+      "six_sizes_rendered": true,
+      "variable_advance_match": true,
+      "editable_ufo_readable": true
+    },
+    "SemiBold": {
+      "weight": 600,
+      "ttf_otf_cmap_identical": true,
+      "portuguese_NFC_NFD": true,
+      "kern_dlig_tnum": true,
+      "six_sizes_rendered": true,
+      "variable_advance_match": true,
+      "editable_ufo_readable": true
+    },
+    "Bold": {
+      "weight": 700,
+      "ttf_otf_cmap_identical": true,
+      "portuguese_NFC_NFD": true,
+      "kern_dlig_tnum": true,
+      "six_sizes_rendered": true,
+      "variable_advance_match": true,
+      "editable_ufo_readable": true
+    },
+    "ExtraBold": {
+      "weight": 800,
+      "ttf_otf_cmap_identical": true,
+      "portuguese_NFC_NFD": true,
+      "kern_dlig_tnum": true,
+      "six_sizes_rendered": true,
+      "variable_advance_match": true,
+      "editable_ufo_readable": true
+    }
+  },
+  "sizes_px": [
+    12,
+    14,
+    16,
+    24,
+    48,
+    96
+  ],
+  "approved_regular_unchanged": true,
+  "variable_29_positions_monotonic_ink": true,
+  "woff2": "9 WOFF2 decoded and verified"
+}

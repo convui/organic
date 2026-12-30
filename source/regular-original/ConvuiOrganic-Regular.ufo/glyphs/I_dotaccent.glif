@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idotaccent" format="2">
+  <advance width="230"/>
+  <unicode hex="0130"/>
+  <outline>
+    <contour>
+      <point x="115.0" y="700.0" type="line" smooth="yes"/>
+      <point x="86.83347775862956" y="700.0"/>
+      <point x="64.0" y="677.1665222413704"/>
+      <point x="64.0" y="649.0" type="curve" smooth="yes"/>
+      <point x="64.0" y="51.0" type="line" smooth="yes"/>
+      <point x="64.0" y="22.833477758629556"/>
+      <point x="86.83347775862956" y="0.0"/>
+      <point x="115.00000000000001" y="0.0" type="curve" smooth="yes"/>
+      <point x="143.16652224137047" y="0.0"/>
+      <point x="166.0" y="22.833477758629556"/>
+      <point x="166.0" y="51.0" type="curve" smooth="yes"/>
+      <point x="166.0" y="649.0" type="line" smooth="yes"/>
+      <point x="166.0" y="677.1665222413704"/>
+      <point x="143.16652224137047" y="700.0"/>
+      <point x="115.00000000000001" y="700.0" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="114.995117" y="857.0" type="line" smooth="yes"/>
+      <point x="86.27631000879875" y="857.0"/>
+      <point x="62.995117" y="833.7188069912013"/>
+      <point x="62.99511699999999" y="805.0" type="curve" smooth="yes"/>
+      <point x="62.995117" y="776.2811930087987"/>
+      <point x="86.27631000879875" y="753.0"/>
+      <point x="114.995117" y="753.0" type="curve" smooth="yes"/>
+      <point x="115.004882625" y="753.0" type="line" smooth="yes"/>
+      <point x="143.72368976264787" y="752.9999997928932"/>
+      <point x="167.004883" y="776.2811928623521"/>
+      <point x="167.004883" y="805.0" type="curve" smooth="yes"/>
+      <point x="167.004883" y="833.7188071376479"/>
+      <point x="143.72368976264787" y="857.0000002071067"/>
+      <point x="115.004882625" y="857.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

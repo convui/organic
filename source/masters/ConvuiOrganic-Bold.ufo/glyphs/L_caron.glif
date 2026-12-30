@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lcaron" format="2">
+  <advance width="720"/>
+  <unicode hex="013D"/>
+  <outline>
+    <contour>
+      <point x="140" y="700" type="qcurve"/>
+      <point x="140" y="700" type="line"/>
+      <point x="174" y="700"/>
+      <point x="223" y="655"/>
+      <point x="223" y="624" type="qcurve"/>
+      <point x="223" y="160" type="line"/>
+      <point x="223" y="152"/>
+      <point x="225" y="147"/>
+      <point x="222" y="151" type="qcurve"/>
+      <point x="217" y="154"/>
+      <point x="223" y="152"/>
+      <point x="234" y="152" type="qcurve"/>
+      <point x="580" y="152" type="line"/>
+      <point x="614" y="152"/>
+      <point x="663" y="107"/>
+      <point x="663" y="76" type="qcurve"/>
+      <point x="663" y="45"/>
+      <point x="614" y="0"/>
+      <point x="580" y="0" type="qcurve"/>
+      <point x="234" y="0" type="line"/>
+      <point x="199" y="0"/>
+      <point x="132" y="19"/>
+      <point x="106" y="43" type="qcurve"/>
+      <point x="79" y="66"/>
+      <point x="57" y="128"/>
+      <point x="57" y="160" type="qcurve"/>
+      <point x="57" y="624" type="line"/>
+      <point x="57" y="655"/>
+      <point x="106" y="700"/>
+    </contour>
+    <contour>
+      <point x="248" y="929" type="qcurve"/>
+      <point x="271" y="930"/>
+      <point x="288" y="916" type="qcurve"/>
+      <point x="360" y="858" type="line"/>
+      <point x="432" y="916" type="line"/>
+      <point x="449" y="930"/>
+      <point x="497" y="927"/>
+      <point x="512" y="910" type="qcurve"/>
+      <point x="528" y="895"/>
+      <point x="525" y="851"/>
+      <point x="506" y="837" type="qcurve"/>
+      <point x="397" y="749" type="line"/>
+      <point x="382" y="736"/>
+      <point x="338" y="736"/>
+      <point x="323" y="749" type="qcurve"/>
+      <point x="214" y="837" type="line"/>
+      <point x="195" y="851"/>
+      <point x="192" y="895"/>
+      <point x="208" y="910" type="qcurve"/>
+      <point x="223" y="927"/>
+    </contour>
+  </outline>
+</glyph>

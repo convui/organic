@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotlessi" format="2">
+  <advance width="216"/>
+  <unicode hex="0131"/>
+  <outline>
+    <contour>
+      <point x="108.0" y="539.0" type="line" smooth="yes"/>
+      <point x="79.83347775862956" y="539.0"/>
+      <point x="57.00000000000001" y="516.1665222413706"/>
+      <point x="57.00000000000001" y="488.0" type="curve" smooth="yes"/>
+      <point x="57.0" y="51.0" type="line" smooth="yes"/>
+      <point x="57.00000000000001" y="22.833477758629556"/>
+      <point x="79.83347775862956" y="0.0"/>
+      <point x="108.00000000000001" y="0.0" type="curve" smooth="yes"/>
+      <point x="136.16652224137047" y="0.0"/>
+      <point x="159.0" y="22.833477758629556"/>
+      <point x="159.0" y="51.0" type="curve" smooth="yes"/>
+      <point x="159.0" y="488.0" type="line" smooth="yes"/>
+      <point x="159.0" y="516.1665222413706"/>
+      <point x="136.16652224137047" y="539.0"/>
+      <point x="108.00000000000001" y="539.0" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

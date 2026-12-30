@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis" format="2">
+  <advance width="457"/>
+  <unicode hex="00A8"/>
+  <outline>
+    <contour>
+      <point x="137" y="666" type="qcurve"/>
+      <point x="137" y="666" type="line"/>
+      <point x="170" y="666"/>
+      <point x="216" y="625"/>
+      <point x="216" y="595" type="qcurve"/>
+      <point x="216" y="566"/>
+      <point x="170" y="524"/>
+      <point x="137" y="524" type="qcurve"/>
+      <point x="137" y="524" type="line"/>
+      <point x="103" y="524"/>
+      <point x="57" y="566"/>
+      <point x="57" y="595" type="qcurve"/>
+      <point x="57" y="625"/>
+      <point x="103" y="666"/>
+    </contour>
+    <contour>
+      <point x="321" y="666" type="qcurve"/>
+      <point x="321" y="666" type="line"/>
+      <point x="354" y="666"/>
+      <point x="400" y="625"/>
+      <point x="400" y="595" type="qcurve"/>
+      <point x="400" y="566"/>
+      <point x="354" y="524"/>
+      <point x="321" y="524" type="qcurve"/>
+      <point x="321" y="524" type="line"/>
+      <point x="287" y="524"/>
+      <point x="241" y="566"/>
+      <point x="241" y="595" type="qcurve"/>
+      <point x="241" y="625"/>
+      <point x="287" y="666"/>
+    </contour>
+  </outline>
+</glyph>

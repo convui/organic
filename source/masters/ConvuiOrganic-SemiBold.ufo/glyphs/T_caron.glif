@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcaron" format="2">
+  <advance width="785"/>
+  <unicode hex="0164"/>
+  <outline>
+    <contour>
+      <point x="111" y="700" type="qcurve"/>
+      <point x="392" y="700" type="line"/>
+      <point x="674" y="700" type="line"/>
+      <point x="704" y="700"/>
+      <point x="747" y="660"/>
+      <point x="747" y="631" type="qcurve"/>
+      <point x="747" y="603"/>
+      <point x="704" y="563"/>
+      <point x="674" y="563" type="qcurve"/>
+      <point x="465" y="563" type="line"/>
+      <point x="465" y="69" type="line"/>
+      <point x="465" y="40"/>
+      <point x="422" y="0"/>
+      <point x="392" y="0" type="qcurve"/>
+      <point x="362" y="0"/>
+      <point x="319" y="40"/>
+      <point x="319" y="69" type="qcurve"/>
+      <point x="319" y="563" type="line"/>
+      <point x="111" y="563" type="line"/>
+      <point x="81" y="563"/>
+      <point x="38" y="603"/>
+      <point x="38" y="631" type="qcurve"/>
+      <point x="38" y="660"/>
+      <point x="81" y="700"/>
+    </contour>
+    <contour>
+      <point x="280" y="927" type="qcurve"/>
+      <point x="301" y="928"/>
+      <point x="317" y="915" type="qcurve"/>
+      <point x="393" y="852" type="line"/>
+      <point x="468" y="915" type="line"/>
+      <point x="484" y="928"/>
+      <point x="526" y="926"/>
+      <point x="539" y="910" type="qcurve"/>
+      <point x="553" y="896"/>
+      <point x="550" y="856"/>
+      <point x="535" y="843" type="qcurve"/>
+      <point x="426" y="753" type="line"/>
+      <point x="411" y="741"/>
+      <point x="374" y="741"/>
+      <point x="359" y="753" type="qcurve"/>
+      <point x="250" y="843" type="line"/>
+      <point x="235" y="856"/>
+      <point x="232" y="896"/>
+      <point x="246" y="910" type="qcurve"/>
+      <point x="259" y="926"/>
+    </contour>
+  </outline>
+</glyph>

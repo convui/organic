@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convui Organic / Type Lab</title>
+<style>
+@font-face{font-family:Convui Organic;src:url('fonts/ConvuiOrganic-Variable.woff2') format('woff2');font-weight:100 800;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#f8f5f0;color:#210d2c;font:16px 'Convui Organic',sans-serif;line-height:1.5}header{padding:36px 6vw;background:#210d2c;color:#fffaf5}header h1{font-size:clamp(55px,10vw,130px);font-weight:700;line-height:1;margin:0;font-variant-ligatures:discretionary-ligatures}header p{margin:12px 0 0;color:#edccff}main{max-width:1400px;margin:auto;padding:32px 6vw}.controls{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-bottom:1px solid #d8cdd8;padding-bottom:20px}input{accent-color:#7339ca}textarea{background:white;color:inherit;min-height:230px;width:100%;padding:22px;margin:26px 0;border:1px solid #d8cdd8;border-radius:12px;font:inherit;line-height:1.2;resize:vertical}textarea.dark{background:#210d2c;color:#fffaf5}.row{display:flex;gap:18px;padding:12px 0;border-top:1px solid #d8cdd8;align-items:center;flex-wrap:wrap}.row small{color:#6b586e;min-width:110px}.sample{font-size:clamp(22px,3vw,48px);overflow-wrap:anywhere;flex:1}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.panel{padding:24px;border:1px solid #d8cdd8;border-radius:14px;background:white}.panel h3{margin:0;font-weight:600}.panel button{border:0;border-radius:8px;background:#210d2c;color:white;padding:10px 15px;font:500 14px 'Convui Organic';cursor:pointer}.foot{color:#6b586e;font-size:14px;margin-top:30px}.panel input{padding:9px;border:1px solid #d8cdd8;border-radius:8px;max-width:100%;font:400 14px 'Convui Organic'}
+</style>
+<header><h1>convui<span style="color:#ec7026">.</span></h1><p>Organic / Type lab — v0.2.0</p></header>
+<main>
+<div class="controls">
+<label>Peso <input type="range" id="weight" min="100" max="800" value="400"> <output id="weightval">400</output></label>
+<label>Tamanho <input type="range" id="size" min="12" max="120" value="55"> <output id="sizeval">55</output> px</label>
+<label><input type="checkbox" id="dlig"> Ligaturas expressivas</label>
+<label><input type="checkbox" id="tnum"> Numerais tabulares</label>
+<label><input type="checkbox" id="kern" checked> Kerning</label>
+<label><input type="checkbox" id="dark"> Fundo escuro</label>
+</div>
+<textarea id="sample" aria-label="Texto de teste">Fluidez que conecta.
+Informação, interação e evolução.
+Á À Â Ã É Ê Í Ó Ô Õ Ú Ü Ç — 0123456789</textarea>
+<h2>Família</h2>
+<div id="rows"></div>
+<h2>Aplicação em interface</h2>
+<div class="grid"><div class="panel"><h3>Resumo do projeto</h3><p style="font-size:32px;font-weight:700;font-variant-numeric:tabular-nums;margin:12px 0">R$ 8.450,00</p><p style="font-size:14px">Informação atualizada há 5 minutos.</p><button type="button" onclick="this.textContent='Relatório preparado'">Ver relatório</button></div><div class="panel"><h3>Converse com a IA</h3><p>Olá! Como posso ajudar você?</p><input placeholder="Escreva uma mensagem" aria-label="Mensagem"></div><div class="panel"><h3>Ligaturas</h3><p style="font-size:37px;font-variant-ligatures:discretionary-ligatures">co cv nv ui<br>fi fl ft st ct tt</p></div></div>
+<p class="foot">A página funciona localmente, usando a fonte variável incluída no pacote. Não requer Office ou instalação.</p>
+</main>
+<script>
+const q=id=>document.getElementById(id),s=q('sample');
+const names=['Thin','ExtraLight','Light','Regular','Medium','SemiBold','Bold','ExtraBold'];
+for(let i=0;i<8;i++){let row=document.createElement('div');row.className='row';let label=document.createElement('small');label.textContent=(100*(i+1))+' / '+names[i];let sample=document.createElement('div');sample.className='sample';sample.style.fontWeight=100*(i+1);sample.textContent='Fluidez que conecta. Áãç 012';row.append(label,sample);q('rows').append(row)}
+function refresh(){q('weightval').textContent=q('weight').value;q('sizeval').textContent=q('size').value;s.style.fontWeight=q('weight').value;s.style.fontSize=q('size').value+'px';s.style.fontVariantLigatures=q('dlig').checked?'common-ligatures discretionary-ligatures':'common-ligatures';s.style.fontVariantNumeric=q('tnum').checked?'tabular-nums':'proportional-nums';s.style.fontKerning=q('kern').checked?'normal':'none';s.classList.toggle('dark',q('dark').checked)}
+for(const id of ['weight','size','dlig','tnum','kern','dark'])q(id).addEventListener('input',refresh);refresh()
+</script>
+</html>
