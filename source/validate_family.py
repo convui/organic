@@ -2,7 +2,7 @@ from pathlib import Path
 from fontTools.ttLib import TTFont
 from fontTools.ufoLib import UFOReader
 from PIL import ImageFont,features
-import unicodedata as ud, json, subprocess, sys
+import unicodedata as ud, json, subprocess, sys, importlib.util
 R=Path(__file__).resolve().parents[1]; F=R/'fonts'; S=R/'source'
 styles=['Thin','ExtraLight','Light','Regular','Medium','SemiBold','Bold','ExtraBold']
 required=set(range(32,127))|set(range(160,256))|set(range(256,384))
@@ -22,6 +22,10 @@ for i,style in enumerate(styles,1):
  w=100*i; stem=F/f'ConvuiOrganic-{style}'
  ttf=TTFont(str(stem)+'.ttf');otf=TTFont(str(stem)+'.otf')
  assert ttf.getBestCmap()==otf.getBestCmap()==cmap
+ for font_obj in (ttf,otf):
+  assert 'SIL Open Font License' in font_obj['name'].getDebugName(13)
+  assert 'Reserved Font Name' in font_obj['name'].getDebugName(0)
+  assert font_obj['name'].getDebugName(14)=='https://openfontlicense.org'
  assert required<=set(cmap)
  assert ttf['OS/2'].usWeightClass==otf['OS/2'].usWeightClass==w
  assert ttf['head'].yMin>=-330 and ttf['head'].yMax<=1100
@@ -31,6 +35,7 @@ for i,style in enumerate(styles,1):
    assert mask(f,word)==mask(f,ud.normalize('NFD',word)),(style,ext,word)
   assert f.getlength('AV',features=['kern'])<f.getlength('AV',features=['-kern'])
   assert f.getlength('co',features=['dlig'])!=f.getlength('co',features=['-dlig'])
+  assert f.getlength('nv',features=['dlig'])!=f.getlength('nv',features=['-dlig'])
   assert len(set(f.getlength(c,features=['tnum']) for c in '0123456789'))==1
   for size in report['sizes_px']:
    f=font(str(stem)+'.'+ext,size)
@@ -39,7 +44,7 @@ for i,style in enumerate(styles,1):
   vf=font(F/'ConvuiOrganic-Variable.ttf',size);vf.set_variation_by_axes([w]);sf=font(str(stem)+'.ttf',size)
   assert abs(vf.getlength('Convui – Áção 0123')-sf.getlength('Convui – Áção 0123'))<1
   # FreeType applies variable rounding differently; widths match within 1 px.
- assert len(UFOReader(S/'masters'/f'ConvuiOrganic-{style}.ufo').getGlyphSet())==len(cmap)+22
+ assert len(UFOReader(S/'masters'/f'ConvuiOrganic-{style}.ufo').getGlyphSet())==len(base.getGlyphOrder())
  woffs.append([str(stem)+'.ttf',str(stem)+'.woff2'])
  report['styles'][style]={'weight':w,'ttf_otf_cmap_identical':True,'portuguese_NFC_NFD':True,'kern_dlig_tnum':True,'six_sizes_rendered':True,'variable_advance_match':True,'editable_ufo_readable':True}
 # Approved Regular outline coordinates, advances and rendering remain intact.
@@ -49,7 +54,7 @@ assert base['hmtx'].metrics==r['hmtx'].metrics
 for size in report['sizes_px']:
  a=font(S/'ConvuiOrganic-Regular.ttf',size);b=font(F/'ConvuiOrganic-Regular.ttf',size)
  assert mask(a,'Fluidez que conecta. Informação, interação, evolução.')==mask(b,'Fluidez que conecta. Informação, interação, evolução.')
-report['approved_regular_unchanged']=True
+report['source_regular_preserved']=True
 # Intermediate weights are truly interpolated, including glyph ink area.
 areas=[]
 for w in range(100,801,25):
@@ -70,6 +75,7 @@ for a,b in json.loads(sys.argv[1]):
   assert 'gvar' in y and 'fvar' in y
 print('9 WOFF2 decoded and verified')
 """
-res=subprocess.run(['/usr/bin/python3','-c',code,json.dumps(woffs)],capture_output=True,text=True,check=True)
+python_woff=sys.executable if any(importlib.util.find_spec(n) for n in ('brotli','brotlicffi')) else '/usr/bin/python3'
+res=subprocess.run([python_woff,'-c',code,json.dumps(woffs)],capture_output=True,text=True,check=True)
 report['woff2']=res.stdout.strip()
 (R/'proof'/'validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False,indent=2))

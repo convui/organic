@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+source/masters/
+source/ConvuiOrganic.designspace
+source/ConvuiOrganic-UFO.designspace
+source/regular-original/fonts/
+source/regular-original/proof/
+source/regular-original/source/centerlines/
+source/regular-original/source/*.ufo/
+source/regular-original/source/features.fea

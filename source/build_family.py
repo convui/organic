@@ -15,7 +15,7 @@ from fontTools.pens.boundsPen import BoundsPen
 from fontTools.ufoLib import UFOWriter
 from fontTools.pens.pointPen import SegmentToPointPen
 from types import SimpleNamespace
-R=Path(__file__).resolve().parents[1]; S=R/'source'; F=R/'fonts'; M=S/'masters'; M.mkdir(exist_ok=True)
+R=Path(__file__).resolve().parents[1]; S=R/'source'; F=R/'fonts'; M=S/'masters'; M.mkdir(exist_ok=True); F.mkdir(exist_ok=True)
 STYLES=[(100,'Thin',-29),(200,'ExtraLight',-21),(300,'Light',-13),(400,'Regular',0),(500,'Medium',11),(600,'SemiBold',22),(700,'Bold',32),(800,'ExtraBold',41)]
 BASE=TTFont(S/'ConvuiOrganic-Regular.ttf')
 ORDER=BASE.getGlyphOrder(); cmap=BASE.getBestCmap(); inverse={n:chr(cp) for cp,n in cmap.items()}
@@ -51,13 +51,13 @@ def metadata(f,w,style):
     nm=f['name']; family='Convui Organic'; ps='ConvuiOrganic-'+style
     legFamily=family if style in ['Regular','Bold'] else family+' '+style
     legStyle=style if style in ['Regular','Bold'] else 'Regular'
-    vals={1:legFamily,2:legStyle,3:f'Convui Organic {style} 0.200; Convui',4:f'{family} {style}',5:'Version 0.200',6:ps,16:family,17:style}
+    vals={0:'Copyright (c) 2026 The Convui Project Authors (https://github.com/convui/organic), with Reserved Font Name "Convui Organic".',13:'Licensed under the SIL Open Font License, Version 1.1.',14:'https://openfontlicense.org',1:legFamily,2:legStyle,3:f'Convui Organic {style} 0.201; Convui',4:f'{family} {style}',5:'Version 0.201',6:ps,16:family,17:style}
     for idx,value in vals.items():
         for p,e,l in [(3,1,0x409),(1,0,0)]:nm.setName(value,idx,p,e,l)
     os2=f['OS/2'];os2.usWeightClass=w
     os2.fsSelection=(1<<7)|((1<<5) if style=='Bold' else ((1<<6) if legStyle=='Regular' else 0))
     f['head'].macStyle=1 if style=='Bold' else 0
-    f['head'].fontRevision=.2
+    f['head'].fontRevision=.201
     os2.usWinAscent=1100; os2.usWinDescent=330
     os2.sTypoAscender=1050;os2.sTypoDescender=-300
     f['hhea'].ascent=1050;f['hhea'].descent=-300
@@ -157,7 +157,7 @@ def cff_from_ttf(ttf,path,weight,style):
     gs=ttf.getGlyphSet(); chars={}
     for n in ORDER:
         p=T2CharStringPen(ttf['hmtx'][n][0],None);gs[n].draw(p);chars[n]=p.getCharString(private=None,globalSubrs=None)
-    fb.setupCFF('ConvuiOrganic-'+style,{'FullName':'Convui Organic '+style,'FamilyName':'Convui Organic','Weight':style,'version':'0.200'},chars,{})
+    fb.setupCFF('ConvuiOrganic-'+style,{'FullName':'Convui Organic '+style,'FamilyName':'Convui Organic','Weight':style,'version':'0.201'},chars,{})
     fb.setupHorizontalMetrics(ttf['hmtx'].metrics);fb.setupHorizontalHeader(ascent=1050,descent=-300)
     fb.setupNameTable({'familyName':'Convui Organic','styleName':style,'psName':'ConvuiOrganic-'+style})
     fb.setupOS2(version=4,sTypoAscender=1050,sTypoDescender=-300,usWinAscent=1100,usWinDescent=330,sxHeight=540,sCapHeight=700,usWeightClass=weight,fsSelection=0x80)
@@ -167,7 +167,7 @@ def cff_from_ttf(ttf,path,weight,style):
     metadata(fb.font,weight,style);fb.save(path)
 def ufo(ttf,path,weight,style):
     with UFOWriter(path,formatVersion=3) as wr:
-        wr.writeInfo(SimpleNamespace(familyName='Convui Organic',styleName=style,unitsPerEm=1000,ascender=1050,descender=-300,xHeight=540,capHeight=700,versionMajor=0,versionMinor=200,openTypeOS2WeightClass=weight))
+        wr.writeInfo(SimpleNamespace(familyName='Convui Organic',styleName=style,unitsPerEm=1000,ascender=1050,descender=-300,xHeight=540,capHeight=700,versionMajor=0,versionMinor=201,openTypeOS2WeightClass=weight,copyright='Copyright (c) 2026 The Convui Project Authors (https://github.com/convui/organic), with Reserved Font Name "Convui Organic".',openTypeNameLicense='Licensed under the SIL Open Font License, Version 1.1.',openTypeNameLicenseURL='https://openfontlicense.org'))
         wr.writeFeatures((S/'regular-original'/'features.fea').read_text())
         wr.writeLib({'public.glyphOrder':ORDER}); gs=wr.getGlyphSet(); gset=ttf.getGlyphSet()
         for n in ORDER:

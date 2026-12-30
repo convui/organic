@@ -1,0 +1,35 @@
+name: Build and validate fonts
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install build dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Build font family and editable masters
+        run: python source/build_family.py
+      - name: Validate character coverage, layout and weight interpolation
+        run: python source/validate_family.py
+      - name: Render specimens
+        run: python source/specimen_family.py
+      - name: Upload build outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: convui-organic-build
+          path: |
+            fonts/
+            proof/
+            source/masters/
+            source/*.designspace
+            OFL.txt

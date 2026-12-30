@@ -24,12 +24,12 @@ for i,s in enumerate(styles):
  text(1385,y+36,'Áãç 012','%s'%s,63,maxw=347)
 d.rectangle((0,1382,1800,1550),fill='#e9dcf2')
 text(70,1412,'Uma linguagem que ganha forma.','Medium',57,maxw=1660)
-text(72,1485,'373 glifos  •  351 caracteres Unicode  •  oito pesos  •  eixo variável wght','Regular',28,maxw=1660)
+text(72,1485,'373 glyphs  •  351 Unicode characters  •  eight weights  •  variable axis wght','Regular',28,maxw=1660)
 im.save(R/'proof'/'ConvuiOrganic-Family-Specimen.png',optimize=True)
 # UI reading specimen actual pixels in size choices; dark and light.
 im=Image.new('RGB',(1700,1050),paper);d=ImageDraw.Draw(im)
-text(70,48,'Convui Organic / teste de leitura','SemiBold',55)
-text(70,122,'Tamanhos de referência da interface — renderização real','Regular',28,muted)
+text(70,48,'Convui Organic / reading test','SemiBold',55)
+text(70,122,'Interface reference sizes — actual font rendering','Regular',28,muted)
 sizes=[12,14,16,24,48,96]; ys=[208,278,350,440,565,755]
 for i,(z,y) in enumerate(zip(sizes,ys)):
  d.line((70,y-16,1630,y-16),fill=line,width=2)
@@ -39,5 +39,5 @@ for i,(z,y) in enumerate(zip(sizes,ys)):
  line1='Informação. Ação e evolução.' if z<48 else 'A criação'
  text(245,y+8,line1,'Regular',z,ink,maxw=650)
  text(952,y+8,line1,'Medium',z,'#fffaf5',maxw=650)
-text(70,995,'Regular 400 (claro) / Medium 500 (escuro)','Regular',25,muted)
+text(70,995,'Regular 400 (light) / Medium 500 (dark)','Regular',25,muted)
 im.save(R/'proof'/'ConvuiOrganic-Reading-Specimen.png',optimize=True)

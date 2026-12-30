@@ -6,10 +6,16 @@
     <integer>1050</integer>
     <key>capHeight</key>
     <integer>700</integer>
+    <key>copyright</key>
+    <string>Copyright (c) 2026 The Convui Project Authors (https://github.com/convui/organic), with Reserved Font Name "Convui Organic".</string>
     <key>descender</key>
     <integer>-300</integer>
     <key>familyName</key>
     <string>Convui Organic</string>
+    <key>openTypeNameLicense</key>
+    <string>Licensed under the SIL Open Font License, Version 1.1.</string>
+    <key>openTypeNameLicenseURL</key>
+    <string>https://openfontlicense.org</string>
     <key>openTypeOS2WeightClass</key>
     <integer>800</integer>
     <key>styleName</key>
@@ -19,7 +25,7 @@
     <key>versionMajor</key>
     <integer>0</integer>
     <key>versionMinor</key>
-    <integer>200</integer>
+    <integer>201</integer>
     <key>xHeight</key>
     <integer>540</integer>
   </dict>
